@@ -1,0 +1,40 @@
+.numbers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.number{
+    width: 50px;
+    height: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+.number_1{
+    margin-right: 15px;
+}
+.arithmetic{
+    width: 65px;
+    height: 175px;
+    display: flex;
+    justify-content: center;
+    align-content: space-around;
+    flex-wrap: wrap;
+}
+.arithmetic_signs{
+    width: 45px;
+    height: 25px;
+    border-radius: 5px;
+}
+.arithmetic_signs:hover{
+    background-color: greenyellow;
+}
+.number_2{
+    margin-left: 15px;
+}
+.div-output{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
